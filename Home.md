@@ -7,3 +7,6 @@ Features :
 - Create automatic markers with search for a particular theme. For example, all lines containing ### would be marked. It allow to add "chapters" by starting specific lines with specific terms
 - Move quickly from a marker to another, simply by selecting a marker in the list with auto jump function, or manually, without it
 
+Here's a quick [demonstration video](https://www.youtube.com/watch?v=53ZXxjtYpGk) 
+
+
